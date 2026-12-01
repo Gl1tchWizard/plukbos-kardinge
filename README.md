@@ -4,6 +4,8 @@ Open-source kaartviewer voor de bomen in het plukbos bij Kardinge in Groningen. 
 
 De viewer is een statische website: HTML, CSS, JavaScript en twee JSON-bestanden. Er is geen database, geen build-stap en geen servercode. Elke webserver die bestanden kan serveren, kan hem hosten.
 
+Live: https://gl1tchwizard.github.io/plukbos-kardinge/
+
 ## Structuur
 
 ```
